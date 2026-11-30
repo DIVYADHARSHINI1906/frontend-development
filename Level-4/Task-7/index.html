@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 7: Component-Based Styling (Bootstrap 5) - Cognifyz Internship</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Custom Component Styling -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- 1. Bootstrap Navbar Component -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top custom-navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <span class="text-primary">Cognifyz</span> Hub
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#hero">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#components">Components</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">Reviews</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#faq">FAQ</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <button class="btn btn-primary custom-btn px-4" data-bs-toggle="modal" data-bs-target="#inquiryModal">
+                            <i class="bi bi-rocket-takeoff me-1"></i> Get Started
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. Hero Section Component -->
+    <header id="hero" class="hero-section py-5">
+        <div class="container py-lg-5">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <span class="badge bg-primary-subtle text-primary border border-primary-subtle px-3 py-2 rounded-pill fw-semibold mb-3">
+                        Level 4 - Task 7 &bull; Bootstrap 5
+                    </span>
+                    <h1 class="display-4 fw-bold lh-sm text-dark mb-3">
+                        Component-Based Modular Web Architecture
+                    </h1>
+                    <p class="lead text-secondary mb-4">
+                        Leveraging industrial-standard CSS frameworks to produce clean, maintainable, and fully accessible responsive components.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <button class="btn btn-primary btn-lg custom-btn" data-bs-toggle="modal" data-bs-target="#inquiryModal">
+                            Launch Interactive Modal
+                        </button>
+                        <a href="#components" class="btn btn-outline-secondary btn-lg">
+                            Browse Modules
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-card shadow-lg p-4 rounded-4 bg-white border">
+                        <div class="d-flex align-items-center justify-content-between mb-3 border-bottom pb-3">
+                            <h5 class="m-0 fw-bold text-dark"><i class="bi bi-boxes text-primary me-2"></i> Framework Modules</h5>
+                            <span class="badge bg-success-subtle text-success">Active CDN</span>
+                        </div>
+                        <ul class="list-unstyled mb-0">
+                            <li class="py-2 d-flex align-items-center"><i class="bi bi-check-circle-fill text-success me-2"></i> Responsive Navigation with Mobile Collapsing</li>
+                            <li class="py-2 d-flex align-items-center"><i class="bi bi-check-circle-fill text-success me-2"></i> 12-Column Responsive Flex Grid System</li>
+                            <li class="py-2 d-flex align-items-center"><i class="bi bi-check-circle-fill text-success me-2"></i> Custom Cards with Hover Elevations</li>
+                            <li class="py-2 d-flex align-items-center"><i class="bi bi-check-circle-fill text-success me-2"></i> Animated Modals and Dynamic Carousel</li>
+                            <li class="py-2 d-flex align-items-center"><i class="bi bi-check-circle-fill text-success me-2"></i> Accessible Accordion Components</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. Component Showcase (Grid of Cards) -->
+    <section id="components" class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-dark">Modular Component Cards</h2>
+                <p class="text-secondary">Engineered with Bootstrap Grid &amp; styled with custom aesthetic overrides.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm custom-card">
+                        <div class="card-body p-4 d-flex flex-column">
+                            <div class="icon-shape bg-primary text-white rounded-3 mb-3">
+                                <i class="bi bi-laptop fs-4"></i>
+                            </div>
+                            <h5 class="card-title fw-bold text-dark">Responsive Layouts</h5>
+                            <p class="card-text text-secondary flex-grow-1">
+                                Fluid containers and flexible breakpoints allow smooth transitions across all viewports.
+                            </p>
+                            <a href="#" class="btn btn-sm btn-link text-primary text-decoration-none p-0 fw-semibold">
+                                Learn More <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm custom-card">
+                        <div class="card-body p-4 d-flex flex-column">
+                            <div class="icon-shape bg-info text-white rounded-3 mb-3">
+                                <i class="bi bi-palette fs-4"></i>
+                            </div>
+                            <h5 class="card-title fw-bold text-dark">Theme Customization</h5>
+                            <p class="card-text text-secondary flex-grow-1">
+                                Custom CSS rules seamlessly override framework defaults with brand-specific palettes.
+                            </p>
+                            <a href="#" class="btn btn-sm btn-link text-primary text-decoration-none p-0 fw-semibold">
+                                Learn More <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm custom-card">
+                        <div class="card-body p-4 d-flex flex-column">
+                            <div class="icon-shape bg-success text-white rounded-3 mb-3">
+                                <i class="bi bi-shield-check fs-4"></i>
+                            </div>
+                            <h5 class="card-title fw-bold text-dark">Accessibility &amp; Standards</h5>
+                            <p class="card-text text-secondary flex-grow-1">
+                                WCAG-compliant color contrasts, keyboard navigability, and ARIA attributes out of the box.
+                            </p>
+                            <a href="#" class="btn btn-sm btn-link text-primary text-decoration-none p-0 fw-semibold">
+                                Learn More <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Carousel Component -->
+    <section id="testimonials" class="py-5">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-dark">Intern Testimonials Carousel</h2>
+                <p class="text-secondary">Dynamic interactive carousel component built on Bootstrap's Carousel module.</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div id="testimonialCarousel" class="carousel slide custom-carousel shadow-sm rounded-4 p-4 p-lg-5 bg-white border" data-bs-ride="carousel">
+                        <div class="carousel-indicators mb-0">
+                            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                        </div>
+                        <div class="carousel-inner pb-4">
+                            <div class="carousel-item active text-center">
+                                <p class="lead fst-italic text-secondary mb-4">
+                                    "The structured internship tasks at Cognifyz helped me transition from basic HTML/CSS to advanced asynchronous API handling with real confidence."
+                                </p>
+                                <h6 class="fw-bold text-dark m-0">Alex Johnson</h6>
+                                <small class="text-muted">Front-End Developer Intern</small>
+                            </div>
+                            <div class="carousel-item text-center">
+                                <p class="lead fst-italic text-secondary mb-4">
+                                    "Mastering media queries and component-based design gave me the skills required for modern industry engineering standards."
+                                </p>
+                                <h6 class="fw-bold text-dark m-0">Sophia Martinez</h6>
+                                <small class="text-muted">Web Design Intern</small>
+                            </div>
+                            <div class="carousel-item text-center">
+                                <p class="lead fst-italic text-secondary mb-4">
+                                    "The hands-on tasks and practical code structure provide an unbeatable portfolio showcase for LinkedIn and recruiters."
+                                </p>
+                                <h6 class="fw-bold text-dark m-0">David Chen</h6>
+                                <small class="text-muted">Full-Stack Intern</small>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon bg-dark rounded-circle" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon bg-dark rounded-circle" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Accordion (FAQ) Component -->
+    <section id="faq" class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-dark">Frequently Asked Questions</h2>
+                <p class="text-secondary">Interactive Accordion Component demonstrating collapse states.</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion custom-accordion shadow-sm" id="accordionFAQ">
+                        <div class="accordion-item border-0 mb-3 rounded-3 overflow-hidden">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                    What is component-based styling?
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionFAQ">
+                                <div class="accordion-body text-secondary">
+                                    Component-based styling divides user interfaces into independent, reusable, and encapsulated blocks (such as navbars, cards, and modals) which can be consistently styled and composed together.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item border-0 mb-3 rounded-3 overflow-hidden">
+                            <h2 class="accordion-header" id="headingTwo">
+                                <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                    How does Bootstrap 5 streamline front-end workflows?
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionFAQ">
+                                <div class="accordion-body text-secondary">
+                                    Bootstrap provides pre-configured responsive flexbox grids, accessible interactive UI components, utility classes, and reset normalization, significantly speeding up development while avoiding cross-browser inconsistencies.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item border-0 rounded-3 overflow-hidden">
+                            <h2 class="accordion-header" id="headingThree">
+                                <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                    How do we customize framework components?
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionFAQ">
+                                <div class="accordion-body text-secondary">
+                                    We apply custom CSS classes and selector overrides in an external stylesheet (`styles.css`) or configure Sass variables to adapt colors, borders, and shadows to project specifications.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Modal Component -->
+    <div class="modal fade" id="inquiryModal" tabindex="-1" aria-labelledby="inquiryModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg rounded-4">
+                <div class="modal-header border-0 pb-0">
+                    <h5 class="modal-title fw-bold text-dark" id="inquiryModalLabel">
+                        <i class="bi bi-envelope-paper text-primary me-2"></i> Internship Inquiry
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body py-4">
+                    <p class="text-secondary mb-3">This modal demonstrates Bootstrap's interactive JavaScript modal plugin with responsive backdrop and focus trapping.</p>
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Your Name</label>
+                            <input type="text" class="form-control" placeholder="Enter your name">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Email</label>
+                            <input type="email" class="form-control" placeholder="name@example.com">
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer border-0 pt-0">
+                    <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary custom-btn" data-bs-dismiss="modal">Submit Inquiry</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 7. Footer -->
+    <footer class="bg-dark text-white py-4 mt-auto">
+        <div class="container text-center">
+            <p class="mb-1">&copy; 2026 Cognifyz Technologies &bull; Front-End Development Internship Program</p>
+            <small class="text-secondary">Task 7: Component-Based Styling with Bootstrap 5 Framework</small>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JavaScript Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

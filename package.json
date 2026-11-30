@@ -1,0 +1,22 @@
+{
+  "name": "cognifyz-frontend-internship",
+  "version": "1.0.0",
+  "description": "Cognifyz Technologies Front-End Internship Project Showcase",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "cognifyz",
+    "frontend",
+    "internship",
+    "html",
+    "css",
+    "javascript",
+    "bootstrap",
+    "sass"
+  ],
+  "author": "Cognifyz Intern",
+  "license": "ISC"
+}

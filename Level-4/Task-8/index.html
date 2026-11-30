@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 8: CSS Preprocessing with Sass - Cognifyz Internship</title>
+    <!-- Compiled CSS from styles.scss -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="sass-header">
+        <div class="container">
+            <span class="header-badge">Level 4 - Task 8 &bull; CSS Preprocessing</span>
+            <h1>Modern Front-End with <span>Sass (SCSS)</span></h1>
+            <p>
+                Demonstrating modular stylesheet architecture using SCSS variables, mixins, nesting hierarchies, color transformations, and compiler pipelines.
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container main-wrapper">
+        
+        <div class="features-grid">
+            
+            <!-- Card 1: Variables -->
+            <article class="sass-card theme-variables">
+                <div class="sass-card__icon">$</div>
+                <h3 class="sass-card__title">SCSS Variables</h3>
+                <p class="sass-card__desc">
+                    Store reusable color palettes, responsive typography scales, and global spacing values in single definitions.
+                </p>
+                <code class="sass-card__code">
+$primary-color: #4f46e5;<br>
+$border-radius-md: 12px;
+                </code>
+            </article>
+
+            <!-- Card 2: Nesting -->
+            <article class="sass-card theme-nesting">
+                <div class="sass-card__icon">&amp;</div>
+                <h3 class="sass-card__title">Selector Nesting</h3>
+                <p class="sass-card__desc">
+                    Reflect DOM structure cleanly without repeating lengthy selectors. Easily target child elements and pseudo-classes.
+                </p>
+                <code class="sass-card__code">
+.sass-card {<br>
+&nbsp;&nbsp;&amp;:hover { transform: ...; }<br>
+&nbsp;&nbsp;&amp;__title { color: ...; }<br>
+}
+                </code>
+            </article>
+
+            <!-- Card 3: Mixins -->
+            <article class="sass-card theme-mixins">
+                <div class="sass-card__icon">@</div>
+                <h3 class="sass-card__title">Mixins &amp; Functions</h3>
+                <p class="sass-card__desc">
+                    Encapsulate complex CSS patterns like responsive media queries and elevation shadows for one-line reuse.
+                </p>
+                <code class="sass-card__code">
+@mixin respond-to($bp) {<br>
+&nbsp;&nbsp;@media (max-width: $bp) { ... }<br>
+}<br>
+@include card-shadow;
+                </code>
+            </article>
+
+        </div>
+
+        <!-- Interactive Demo Box -->
+        <section class="demo-box">
+            <h2>Sass Preprocessing Output Demonstration</h2>
+            <p>
+                All styles rendered on this webpage are authored inside <code>styles.scss</code> and compiled to 
+                <code>styles.css</code>. Buttons below utilize Sass mixins, nested hover transitions, and dynamic color darkening:
+            </p>
+
+            <div class="buttons-row">
+                <button class="btn-sass btn-sass--primary">Primary Action</button>
+                <button class="btn-sass btn-sass--accent">Accent Action</button>
+                <button class="btn-sass btn-sass--outline">Outline Action</button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="sass-footer">
+        <div class="container">
+            <p>&copy; 2026 Cognifyz Technologies &bull; Front-End Development Internship Program</p>
+            <small>Task 8: Introduction to CSS Preprocessing (Sass/SCSS)</small>
+        </div>
+    </footer>
+
+</body>
+</html>

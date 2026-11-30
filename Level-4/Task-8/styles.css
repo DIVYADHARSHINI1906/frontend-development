@@ -1,0 +1,249 @@
+/* ==========================================================
+   Level 4 - Task 8: Compiled CSS Output (styles.css)
+   Compiled from: styles.scss
+   Cognifyz Front-End Development Internship Program
+   ========================================================== */
+
+/* 1. Global Reset & Body Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* 2. Header (Compiled from .sass-header with nesting) */
+.sass-header {
+  background: linear-gradient(135deg, #0f172a 0%, #2f27a3 100%);
+  color: #ffffff;
+  padding: 55px 0 45px;
+  text-align: center;
+}
+
+.sass-header .header-badge {
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #e0e7ff;
+  padding: 4px 14px;
+  border-radius: 9999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.sass-header h1 {
+  font-size: 2.4rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.sass-header h1 span {
+  color: #38bdf8;
+}
+
+.sass-header p {
+  font-size: 1.1rem;
+  color: #cbd5e1;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* 3. Main Wrapper & Features Grid */
+.main-wrapper {
+  padding: 50px 0;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 45px;
+}
+
+@media (max-width: 768px) {
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 4. Sass Card Component */
+.sass-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+  transition: transform 0.25s ease-in-out, box-shadow 0.25s ease-in-out;
+}
+
+.sass-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+}
+
+.sass-card__icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin-bottom: 18px;
+}
+
+.sass-card__title {
+  font-size: 1.25rem;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.sass-card__desc {
+  color: #64748b;
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+}
+
+.sass-card__code {
+  background-color: #1e293b;
+  color: #38bdf8;
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  font-size: 0.85rem;
+  padding: 10px 14px;
+  border-radius: 6px;
+  display: block;
+  overflow-x: auto;
+}
+
+/* 5. Theme Classes (Generated via @each loop) */
+.theme-variables .sass-card__icon {
+  background-color: rgba(79, 70, 229, 0.12);
+  color: #4f46e5;
+  border: 1px solid rgba(79, 70, 229, 0.25);
+}
+
+.theme-variables .sass-card__title {
+  border-bottom: 2px solid rgba(79, 70, 229, 0.2);
+  padding-bottom: 6px;
+}
+
+.theme-nesting .sass-card__icon {
+  background-color: rgba(5, 150, 105, 0.12);
+  color: #059669;
+  border: 1px solid rgba(5, 150, 105, 0.25);
+}
+
+.theme-nesting .sass-card__title {
+  border-bottom: 2px solid rgba(5, 150, 105, 0.2);
+  padding-bottom: 6px;
+}
+
+.theme-mixins .sass-card__icon {
+  background-color: rgba(217, 119, 6, 0.12);
+  color: #d97706;
+  border: 1px solid rgba(217, 119, 6, 0.25);
+}
+
+.theme-mixins .sass-card__title {
+  border-bottom: 2px solid rgba(217, 119, 6, 0.2);
+  padding-bottom: 6px;
+}
+
+/* 6. Demo Box & Sass Buttons */
+.demo-box {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+}
+
+.demo-box h2 {
+  font-size: 1.6rem;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.demo-box p {
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.demo-box .buttons-row {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.demo-box .buttons-row .btn-sass {
+  padding: 12px 24px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease-in-out;
+}
+
+.demo-box .buttons-row .btn-sass--primary {
+  background-color: #4f46e5;
+  color: #ffffff;
+}
+
+.demo-box .buttons-row .btn-sass--primary:hover {
+  background-color: #3b33bd;
+  transform: scale(1.03);
+}
+
+.demo-box .buttons-row .btn-sass--accent {
+  background-color: #06b6d4;
+  color: #ffffff;
+}
+
+.demo-box .buttons-row .btn-sass--accent:hover {
+  background-color: #058da5;
+  transform: scale(1.03);
+}
+
+.demo-box .buttons-row .btn-sass--outline {
+  background-color: transparent;
+  color: #0f172a;
+  border: 1px solid #e2e8f0;
+}
+
+.demo-box .buttons-row .btn-sass--outline:hover {
+  background-color: #f1f5f9;
+}
+
+/* 7. Footer */
+.sass-footer {
+  background-color: #0f172a;
+  color: #94a3b8;
+  padding: 30px 0;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.sass-footer p {
+  font-size: 0.95rem;
+}
+
+.sass-footer small {
+  font-size: 0.85rem;
+  color: #64748b;
+}

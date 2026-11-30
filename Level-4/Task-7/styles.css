@@ -1,0 +1,126 @@
+/* ==========================================================
+   Level 4 - Task 7: Component-Based Styling (Bootstrap Overrides)
+   Cognifyz Front-End Development Internship Program
+   ========================================================== */
+
+:root {
+    --brand-primary: #2563eb;
+    --brand-hover: #1d4ed8;
+    --brand-dark: #0f172a;
+    --brand-gradient: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #334155;
+    background-color: #ffffff;
+}
+
+/* Custom Navbar */
+.custom-navbar {
+    background-color: var(--brand-dark) !important;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.custom-navbar .nav-link {
+    font-weight: 500;
+    transition: color 0.2s ease;
+    padding: 0.5rem 1rem !important;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+    color: #60a5fa !important;
+}
+
+/* Custom Button Styling */
+.custom-btn {
+    background: var(--brand-gradient);
+    border: none;
+    font-weight: 600;
+    border-radius: 8px;
+    box-shadow: 0 4px 14px rgba(37, 99, 235, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.custom-btn:hover {
+    background: linear-gradient(135deg, #1d4ed8 0%, #6d28d9 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(37, 99, 235, 0.4);
+}
+
+/* Hero Section */
+.hero-section {
+    background: radial-gradient(circle at top right, #eff6ff 0%, #ffffff 80%);
+}
+
+.hero-card {
+    transition: transform 0.3s ease;
+}
+
+.hero-card:hover {
+    transform: translateY(-4px);
+}
+
+/* Card Components */
+.custom-card {
+    border-radius: 14px;
+    transition: all 0.3s ease;
+    background-color: #ffffff;
+    border: 1px solid rgba(226, 232, 240, 0.8) !important;
+}
+
+.custom-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08) !important;
+}
+
+.icon-shape {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Carousel Customization */
+.custom-carousel {
+    background-color: #ffffff;
+}
+
+.carousel-indicators [data-bs-target] {
+    background-color: var(--brand-primary);
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 2.2rem;
+    height: 2.2rem;
+    opacity: 0.6;
+    transition: opacity 0.2s ease;
+}
+
+.carousel-control-prev:hover .carousel-control-prev-icon,
+.carousel-control-next:hover .carousel-control-next-icon {
+    opacity: 1;
+}
+
+/* Accordion Customization */
+.custom-accordion .accordion-item {
+    border: 1px solid #e2e8f0;
+}
+
+.custom-accordion .accordion-button:not(.collapsed) {
+    background-color: #eff6ff;
+    color: var(--brand-primary);
+    box-shadow: none;
+}
+
+.custom-accordion .accordion-button:focus {
+    box-shadow: none;
+    border-color: rgba(37, 99, 235, 0.25);
+}

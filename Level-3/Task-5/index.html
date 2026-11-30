@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 5: API Integration - Cognifyz Internship</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="page-header">
+        <div class="container">
+            <span class="badge">Level 3 - Task 5</span>
+            <h1>Live API Data Explorer</h1>
+            <p>Fetching and dynamically parsing external asynchronous data from the <strong>JSONPlaceholder API</strong> using modern JavaScript <code>fetch()</code>.</p>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        <!-- API Control Bar -->
+        <div class="control-panel">
+            <div class="search-wrap">
+                <input type="text" id="search-input" placeholder="🔍 Search posts by title or body text..." autocomplete="off">
+            </div>
+            
+            <div class="controls-actions">
+                <select id="limit-select" class="custom-select" title="Number of posts to fetch">
+                    <option value="9">Display 9 Posts</option>
+                    <option value="18" selected>Display 18 Posts</option>
+                    <option value="30">Display 30 Posts</option>
+                    <option value="50">Display 50 Posts</option>
+                </select>
+
+                <button id="btn-fetch" class="btn btn-primary">
+                    ⚡ Refresh Data
+                </button>
+            </div>
+        </div>
+
+        <!-- Status & Stats Info -->
+        <div class="status-bar">
+            <span id="results-count">Loading data from endpoint...</span>
+            <span class="api-endpoint-badge">
+                Endpoint: <code>https://jsonplaceholder.typicode.com/posts</code>
+            </span>
+        </div>
+
+        <!-- Loading Spinner -->
+        <div id="loading-spinner" class="spinner-container">
+            <div class="spinner"></div>
+            <p>Fetching data from API...</p>
+        </div>
+
+        <!-- Error State Alert -->
+        <div id="error-box" class="error-banner" style="display: none;">
+            <div class="error-icon">⚠️</div>
+            <div class="error-text">
+                <h3>Failed to load API data</h3>
+                <p id="error-message">An error occurred while communicating with the remote server.</p>
+            </div>
+            <button id="btn-retry" class="btn btn-secondary">Retry</button>
+        </div>
+
+        <!-- Posts Grid (Dynamically Populated) -->
+        <div id="posts-grid" class="posts-grid"></div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Cognifyz Technologies &bull; Front-End Development Internship Program</p>
+            <p class="footer-sub">Task 5: API Integration with Fetch API & Dynamic DOM Updates</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

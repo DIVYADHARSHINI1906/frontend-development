@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 4: Interactive Button - Cognifyz Internship</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="page-body">
+
+    <div class="interactive-card">
+        <header class="card-header">
+            <span class="badge">Level 2 - Task 4</span>
+            <h1>Interactive Color Changer</h1>
+            <p>Click the button below to dynamically change the webpage background color using JavaScript event handling.</p>
+        </header>
+
+        <!-- Current Color Indicator -->
+        <div class="color-display-box">
+            <span class="display-label">Current Background Color:</span>
+            <div class="color-value-row">
+                <span id="color-preview" class="color-preview-circle"></span>
+                <code id="color-code">#4f46e5</code>
+                <button id="btn-copy" class="btn-sm" title="Copy Color Code">📋 Copy</button>
+            </div>
+            <span id="copy-status" class="copy-status-text"></span>
+        </div>
+
+        <!-- Main Action Buttons -->
+        <div class="actions-group">
+            <button id="btn-change-color" class="btn btn-main">
+                🎨 Change Background Color
+            </button>
+            <button id="btn-reset-color" class="btn btn-secondary">
+                🔄 Reset Default
+            </button>
+        </div>
+
+        <!-- Palette Presets -->
+        <div class="preset-section">
+            <p class="preset-label">Or Pick a Curated Theme:</p>
+            <div class="preset-chips">
+                <button class="chip" data-color="#1e293b" style="background-color: #1e293b; color: #fff;">Slate Dark</button>
+                <button class="chip" data-color="#0284c7" style="background-color: #0284c7; color: #fff;">Ocean Blue</button>
+                <button class="chip" data-color="#059669" style="background-color: #059669; color: #fff;">Emerald</button>
+                <button class="chip" data-color="#7c3aed" style="background-color: #7c3aed; color: #fff;">Purple Haze</button>
+                <button class="chip" data-color="#ea580c" style="background-color: #ea580c; color: #fff;">Sunset Orange</button>
+                <button class="chip" data-color="#db2777" style="background-color: #db2777; color: #fff;">Rose Pink</button>
+            </div>
+        </div>
+
+        <!-- Click History Counter -->
+        <div class="stats-row">
+            <div>Total Color Switches: <strong id="click-counter">0</strong></div>
+        </div>
+
+        <footer class="card-footer">
+            <p>&copy; 2026 Cognifyz Technologies &bull; Front-End Development Internship</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

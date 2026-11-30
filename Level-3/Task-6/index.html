@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 6: Form Styling & Validation - Cognifyz Internship</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <!-- Form Header -->
+        <header class="form-header">
+            <span class="badge">Level 3 - Task 6</span>
+            <h1>Internship Registration Form</h1>
+            <p>Complete the form below. Real-time client-side validation ensures all fields meet data integrity requirements before submission.</p>
+        </header>
+
+        <!-- Global Alert Message -->
+        <div id="form-alert" class="alert-box" style="display: none;"></div>
+
+        <!-- Registration Form -->
+        <form id="registration-form" novalidate>
+            
+            <!-- Full Name -->
+            <div class="form-group" id="group-fullname">
+                <label for="fullname">Full Name <span class="required">*</span></label>
+                <div class="input-wrapper">
+                    <input type="text" id="fullname" name="fullname" placeholder="John Doe" autocomplete="name">
+                    <span class="status-icon"></span>
+                </div>
+                <small class="error-msg"></small>
+            </div>
+
+            <!-- Email Address -->
+            <div class="form-group" id="group-email">
+                <label for="email">Email Address <span class="required">*</span></label>
+                <div class="input-wrapper">
+                    <input type="email" id="email" name="email" placeholder="john.doe@example.com" autocomplete="email">
+                    <span class="status-icon"></span>
+                </div>
+                <small class="error-msg"></small>
+            </div>
+
+            <!-- Phone Number -->
+            <div class="form-group" id="group-phone">
+                <label for="phone">Phone Number <span class="required">*</span></label>
+                <div class="input-wrapper">
+                    <input type="tel" id="phone" name="phone" placeholder="9876543210 (10 digits)" autocomplete="tel">
+                    <span class="status-icon"></span>
+                </div>
+                <small class="error-msg"></small>
+            </div>
+
+            <!-- Domain Select -->
+            <div class="form-group" id="group-domain">
+                <label for="domain">Internship Domain <span class="required">*</span></label>
+                <div class="input-wrapper">
+                    <select id="domain" name="domain">
+                        <option value="">-- Select Your Specialization --</option>
+                        <option value="Front-End Development" selected>Front-End Development</option>
+                        <option value="Data Science">Data Science</option>
+                        <option value="Machine Learning">Machine Learning</option>
+                        <option value="Full-Stack Web Development">Full-Stack Web Development</option>
+                    </select>
+                    <span class="status-icon"></span>
+                </div>
+                <small class="error-msg"></small>
+            </div>
+
+            <!-- Password -->
+            <div class="form-group" id="group-password">
+                <label for="password">Password <span class="required">*</span></label>
+                <div class="input-wrapper">
+                    <input type="password" id="password" name="password" placeholder="At least 8 characters with 1 number">
+                    <button type="button" class="btn-toggle-pwd" id="toggle-pwd" title="Show/Hide Password">👁️</button>
+                    <span class="status-icon"></span>
+                </div>
+                <div class="pwd-strength-bar">
+                    <div id="pwd-meter" class="pwd-meter"></div>
+                </div>
+                <div class="pwd-strength-label" id="pwd-strength-text">Password strength</div>
+                <small class="error-msg"></small>
+            </div>
+
+            <!-- Confirm Password -->
+            <div class="form-group" id="group-confirm-password">
+                <label for="confirm-password">Confirm Password <span class="required">*</span></label>
+                <div class="input-wrapper">
+                    <input type="password" id="confirm-password" name="confirmPassword" placeholder="Re-enter your password">
+                    <span class="status-icon"></span>
+                </div>
+                <small class="error-msg"></small>
+            </div>
+
+            <!-- Message / Notes -->
+            <div class="form-group" id="group-message">
+                <label for="message">Statement of Purpose / Message</label>
+                <div class="input-wrapper">
+                    <textarea id="message" name="message" rows="3" placeholder="Briefly describe your goals for this internship..."></textarea>
+                </div>
+                <small class="error-msg"></small>
+            </div>
+
+            <!-- Terms & Conditions Checkbox -->
+            <div class="form-group checkbox-group" id="group-terms">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="terms" name="terms">
+                    <span>I agree to maintain academic integrity and abide by Cognifyz internship guidelines <span class="required">*</span></span>
+                </label>
+                <small class="error-msg"></small>
+            </div>
+
+            <!-- Form Buttons -->
+            <div class="form-actions">
+                <button type="submit" id="btn-submit" class="btn btn-submit">
+                    🚀 Submit Application
+                </button>
+                <button type="button" id="btn-reset" class="btn btn-reset">
+                    Clear Form
+                </button>
+            </div>
+        </form>
+
+        <!-- Success Modal -->
+        <div id="success-modal" class="modal-backdrop" style="display: none;">
+            <div class="modal-card">
+                <div class="modal-icon">✅</div>
+                <h2>Submission Successful!</h2>
+                <p>Your details have passed all client-side validation checks.</p>
+                <div class="submission-summary" id="modal-summary"></div>
+                <button type="button" id="btn-close-modal" class="btn btn-primary">Done</button>
+            </div>
+        </div>
+
+        <footer class="form-footer">
+            <p>&copy; 2026 Cognifyz Technologies &bull; Front-End Development Internship Program</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

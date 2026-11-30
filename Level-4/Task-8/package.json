@@ -1,0 +1,22 @@
+{
+  "name": "cognifyz-level4-task8-sass",
+  "version": "1.0.0",
+  "description": "Level 4 Task 8: Introduction to CSS Preprocessing with Sass",
+  "main": "index.html",
+  "scripts": {
+    "build:sass": "sass styles.scss styles.css",
+    "watch:sass": "sass --watch styles.scss:styles.css"
+  },
+  "keywords": [
+    "cognifyz",
+    "internship",
+    "sass",
+    "scss",
+    "preprocessing"
+  ],
+  "author": "Cognifyz Intern",
+  "license": "ISC",
+  "devDependencies": {
+    "sass": "^1.77.0"
+  }
+}

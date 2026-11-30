@@ -1,0 +1,420 @@
+/* ==========================================================
+   Level 2 - Task 3: Responsive Design Stylesheet (styles.css)
+   Cognifyz Front-End Development Internship Program
+   ========================================================== */
+
+/* 1. Global Reset & Box Sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #2563eb;
+    --primary-dark: #1d4ed8;
+    --secondary-color: #0f172a;
+    --accent-color: #06b6d4;
+    --bg-light: #f8fafc;
+    --card-bg: #ffffff;
+    --text-main: #334155;
+    --text-heading: #0f172a;
+    --border-color: #e2e8f0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text-main);
+    background-color: var(--bg-light);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* 2. Responsive Screen Indicator */
+.screen-indicator-wrap {
+    background-color: #1e293b;
+    text-align: center;
+    padding: 8px 12px;
+}
+
+.screen-badge {
+    display: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 4px 14px;
+    border-radius: 9999px;
+    letter-spacing: 0.5px;
+}
+
+.screen-badge.desktop {
+    display: inline-block;
+    background-color: #10b981;
+    color: #ffffff;
+}
+
+/* 3. Navigation Header */
+.header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--secondary-color);
+}
+
+.logo-accent {
+    color: var(--primary-color);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-main);
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--primary-color);
+}
+
+.btn-contact {
+    background-color: var(--primary-color);
+    color: #ffffff !important;
+    padding: 8px 18px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-contact:hover {
+    background-color: var(--primary-dark);
+}
+
+/* 4. Hero Section */
+.hero-section {
+    padding: 70px 0;
+    background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%);
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.badge {
+    display: inline-block;
+    background-color: #dbeafe;
+    color: var(--primary-color);
+    font-size: 0.85rem;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+.hero-title {
+    font-size: 2.8rem;
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--text-heading);
+    margin-bottom: 20px;
+}
+
+.hero-desc {
+    font-size: 1.15rem;
+    color: #64748b;
+    margin-bottom: 30px;
+    max-width: 540px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 16px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 26px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--secondary-color);
+    border: 1px solid #cbd5e1;
+}
+
+.btn-outline:hover {
+    background-color: #f1f5f9;
+    border-color: #94a3b8;
+}
+
+.hero-visual {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.visual-card {
+    background-color: #1e293b;
+    color: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+}
+
+.device-icons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 25px;
+    background-color: #334155;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.code-snippet {
+    background-color: #0f172a;
+    padding: 15px;
+    border-radius: 8px;
+    color: #38bdf8;
+    font-family: monospace;
+    font-size: 0.9rem;
+    border: 1px dashed #475569;
+}
+
+/* 5. Features Grid Section */
+.features-section {
+    padding: 70px 0;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-header h2 {
+    font-size: 2.2rem;
+    color: var(--text-heading);
+    margin-bottom: 12px;
+}
+
+.section-header p {
+    color: #64748b;
+    font-size: 1.05rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* CSS Grid - Desktop 3 Columns */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.card {
+    background-color: var(--card-bg);
+    padding: 30px 24px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px -4px rgba(0, 0, 0, 0.1);
+}
+
+.card-icon {
+    font-size: 2.2rem;
+    margin-bottom: 16px;
+}
+
+.card-title {
+    font-size: 1.25rem;
+    color: var(--text-heading);
+    margin-bottom: 10px;
+}
+
+.card-text {
+    color: var(--text-main);
+    font-size: 0.95rem;
+    line-height: 1.55;
+    flex-grow: 1;
+    margin-bottom: 18px;
+}
+
+.tag {
+    align-self: flex-start;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    background-color: #f1f5f9;
+    color: #475569;
+    padding: 4px 10px;
+    border-radius: 4px;
+}
+
+/* 6. Footer */
+.footer {
+    background-color: var(--secondary-color);
+    color: #94a3b8;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.footer-content p {
+    font-size: 0.95rem;
+}
+
+.footer-sub {
+    font-size: 0.85rem;
+    margin-top: 6px;
+    color: #64748b;
+}
+
+/* ==========================================================
+   MEDIA QUERIES - RESPONSIVE BREAKPOINTS
+   ========================================================== */
+
+/* Medium Devices (Tablets, max-width: 992px) */
+@media screen and (max-width: 992px) {
+    .screen-badge.desktop { display: none; }
+    .screen-badge.tablet { display: inline-block; background-color: #f59e0b; color: #ffffff; }
+
+    .hero-title {
+        font-size: 2.3rem;
+    }
+
+    /* 2 Columns Grid for Tablet */
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 22px;
+    }
+}
+
+/* Small Devices (Mobiles and small tablets, max-width: 768px) */
+@media screen and (max-width: 768px) {
+    .screen-badge.desktop,
+    .screen-badge.tablet { display: none; }
+    .screen-badge.mobile { display: inline-block; background-color: #ef4444; color: #ffffff; }
+
+    /* Navigation stacks or centers */
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    /* Hero stacks vertically */
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-desc {
+        margin: 0 auto 25px auto;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        width: 100%;
+    }
+
+    .visual-card {
+        max-width: 100%;
+    }
+
+    /* 1 Column Grid for Mobile */
+    .grid-container {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .section-header h2 {
+        font-size: 1.8rem;
+    }
+}
+
+/* Extra Small Devices (Phones, max-width: 480px) */
+@media screen and (max-width: 480px) {
+    .hero-title {
+        font-size: 1.85rem;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links {
+        font-size: 0.9rem;
+    }
+}

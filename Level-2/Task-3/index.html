@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 3: Responsive Design - Cognifyz Internship</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Responsive Navigation Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-accent">Cognifyz</span> Dev
+            </div>
+            <nav class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#services">Services</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#about">About</a>
+                <a href="#contact" class="btn-contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Screen Size Indicator Badge -->
+    <div class="screen-indicator-wrap">
+        <span class="screen-badge desktop">Current Viewport: Desktop ( &gt; 992px )</span>
+        <span class="screen-badge tablet">Current Viewport: Tablet ( 768px - 992px )</span>
+        <span class="screen-badge mobile">Current Viewport: Mobile ( &lt; 768px )</span>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">Level 2 - Task 3</span>
+                <h1 class="hero-title">Responsive Web Design with CSS Media Queries</h1>
+                <p class="hero-desc">
+                    Experience seamless adaptation across Mobile, Tablet, and Desktop screens. 
+                    This layout dynamically shifts element dimensions, typography scales, 
+                    and grid column counts based on your viewport width.
+                </p>
+                <div class="hero-actions">
+                    <a href="#services" class="btn btn-primary">Explore Services</a>
+                    <a href="#portfolio" class="btn btn-outline">View Projects</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="visual-card">
+                    <div class="device-icons">
+                        <div class="device-icon">📱 Mobile</div>
+                        <div class="device-icon">💻 Tablet</div>
+                        <div class="device-icon">🖥️ Desktop</div>
+                    </div>
+                    <div class="code-snippet">
+                        <code>@media (max-width: 768px) { ... }</code>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Responsive Feature Grid -->
+    <section id="services" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Responsive Capabilities</h2>
+                <p>Resize your browser window or switch device modes in Developer Tools (F12) to observe changes.</p>
+            </div>
+
+            <div class="grid-container">
+                <!-- Card 1 -->
+                <div class="card">
+                    <div class="card-icon">📐</div>
+                    <h3 class="card-title">Fluid Grid System</h3>
+                    <p class="card-text">
+                        Utilizes modern CSS Grid and Flexbox with relative units (%, rem, vw) to ensure layouts never break.
+                    </p>
+                    <span class="tag">Layout</span>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card">
+                    <div class="card-icon">⚡</div>
+                    <h3 class="card-title">Adaptive Media Queries</h3>
+                    <p class="card-text">
+                        Breakpoints tailored for 1200px, 992px, 768px, and 480px screen widths for precision responsiveness.
+                    </p>
+                    <span class="tag">CSS3</span>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card">
+                    <div class="card-icon">👁️</div>
+                    <h3 class="card-title">Mobile-First Typography</h3>
+                    <p class="card-text">
+                        Hierarchical font scales that provide optimal reading comfort on compact handheld devices and 4K monitors.
+                    </p>
+                    <span class="tag">Typography</span>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="card">
+                    <div class="card-icon">🎯</div>
+                    <h3 class="card-title">Touch-Friendly Controls</h3>
+                    <p class="card-text">
+                        Buttons, navigation links, and touch targets meet minimum accessible touch dimensions (min 44px).
+                    </p>
+                    <span class="tag">UX / UI</span>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="card">
+                    <div class="card-icon">🖼️</div>
+                    <h3 class="card-title">Flexible Media</h3>
+                    <p class="card-text">
+                        Images and graphic containers scale automatically without distortion or unexpected overflow scrolling.
+                    </p>
+                    <span class="tag">Assets</span>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="card">
+                    <div class="card-icon">🚀</div>
+                    <h3 class="card-title">Fast Performance</h3>
+                    <p class="card-text">
+                        Zero heavy dependencies; written in lightweight, clean, and modern vanilla CSS for maximum speed.
+                    </p>
+                    <span class="tag">Speed</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Cognifyz Technologies &bull; Front-End Development Internship Program</p>
+            <p class="footer-sub">Task 3: Responsive Design Demonstration</p>
+        </div>
+    </footer>
+
+</body>
+</html>
